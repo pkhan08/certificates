@@ -1,0 +1,6 @@
+# certificates
+<img width="3513" height="2488" alt="DEVOPS CERTIFICATE" src="https://github.com/user-attachments/assets/af3d7f87-45b2-4692-b0af-3c5b706fa29b" />
+<img width="3508" height="2479" alt="AWS CERTIFICATE" src="https://github.com/user-attachments/assets/56e10795-0e65-4a7e-92d0-2ecdd535692c" />
+<img width="3508" height="2479" alt="DATA ANALYTICS" src="https://github.com/user-attachments/assets/76c2d967-f4a3-4d39-a2be-18aaad5e0a1e" />
+<img width="3508" height="2479" alt="CYBER SECURITY CERTIFICATE" src="https://github.com/user-attachments/assets/b77fe4df-4005-4672-82b9-97c5d2abab15" />
+<img width="3508" height="2479" alt="DATA SCIENCE" src="https://github.com/user-attachments/assets/d71505fb-7fff-4b8f-8d65-c85b5ceca912" />
