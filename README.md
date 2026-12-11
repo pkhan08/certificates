@@ -1,4 +1,6 @@
 # certificates
+<img width="1100" height="900" alt="Aspire-Certificate" src="https://github.com/user-attachments/assets/172e5ef8-3525-4dca-bdf4-282ccc969004" />
+
 ![LT - 2026 - 23D01019189 jpg](https://github.com/user-attachments/assets/648b427e-ac7b-4348-8f3d-0e9d00335779)
 <img width="1755" height="1240" alt="gMTdCXwDdLYoXZ3wG_ifobHAoMjQs9s6bKS_zei3qJoksNXoLazej_1752296778121_completion_certificate_copy_page-0001" src="https://github.com/user-attachments/assets/784f34bc-6fa0-4fec-b1a8-af9ca6c6f17b" />
 <img width="3513" height="2488" alt="DEVOPS CERTIFICATE" src="https://github.com/user-attachments/assets/af3d7f87-45b2-4692-b0af-3c5b706fa29b" />
